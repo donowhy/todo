@@ -1,5 +1,8 @@
-package com.minseung.todo.domain;
+package com.minseung.todo.domain.plannedBlock;
 
+import com.minseung.todo.domain.BaseTimeEntity;
+import com.minseung.todo.domain.project.Project;
+import com.minseung.todo.domain.task.entity.Task;
 import com.minseung.todo.domain.task.entity.enums.BlockType;
 import com.minseung.todo.domain.user.User;
 import jakarta.persistence.*;

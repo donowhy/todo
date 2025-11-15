@@ -1,6 +1,7 @@
-package com.minseung.todo.domain;
+package com.minseung.todo.domain.task.entity;
 
-import com.minseung.todo.domain.user.User;
+import com.minseung.todo.domain.BaseTimeEntity;
+import com.minseung.todo.domain.User;
 import jakarta.persistence.*;
 import lombok.*;
 

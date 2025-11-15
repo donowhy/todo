@@ -1,4 +1,4 @@
-package com.minseung.todo.domain.todo.entity.enums;
+package com.minseung.todo.domain.task.entity.enums;
 
 public enum TaskStatus {
     TODO,

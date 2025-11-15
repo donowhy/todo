@@ -1,5 +1,7 @@
-package com.minseung.todo.domain;
+package com.minseung.todo.domain.project;
 
+import com.minseung.todo.domain.BaseTimeEntity;
+import com.minseung.todo.domain.Goal;
 import com.minseung.todo.domain.task.entity.enums.ProjectType;
 import com.minseung.todo.domain.user.User;
 import jakarta.persistence.*;

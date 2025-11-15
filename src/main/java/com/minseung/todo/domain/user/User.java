@@ -1,12 +1,10 @@
-package com.minseung.todo.domain;
+package com.minseung.todo.domain.user;
 
-// domain/user/User.java
-package com.example.time.domain.user;
-
-import com.example.time.domain.common.BaseTimeEntity;
-import com.example.time.domain.setting.UserSetting;
+import com.minseung.todo.domain.BaseTimeEntity;
 import jakarta.persistence.*;
 import lombok.*;
+
+import java.time.LocalDateTime;
 
 @Getter
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
@@ -37,10 +35,5 @@ public class User extends BaseTimeEntity {
 
     @OneToOne(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
     private UserSetting setting;
-
-    public void attachSetting(UserSetting setting) {
-        this.setting = setting;
-        setting.setUser(this);
-    }
 }
 
